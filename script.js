@@ -53,7 +53,7 @@ if (openButton && openingSection && mainContent) {
             mainContent.hidden = false;
             initializeScrollReveals();
             window.scrollTo({ top: 0, behavior: "smooth" });
-        }, 1380);
+        }, 2350);
 
         // Audio hanya dimulai setelah tindakan pengguna.
         if (backgroundMusic) {
