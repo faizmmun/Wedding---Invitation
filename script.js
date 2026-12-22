@@ -6,8 +6,8 @@
 const GOOGLE_SCRIPT_URL =
     "https://script.google.com/macros/s/AKfycbwAhaeTFwwygtCMTaijiTr2_oPoPgtfDXjZk_QcCJ3SkjClsSt6lPyBhUiaTk3KcwYiVg/exec";
 
-// Tanggal dan waktu akad: 14 Mei 2027, pukul 08.00 WIB.
-const weddingDate = new Date("2027-05-14T08:00:00+07:00");
+// Tanggal dan waktu akad: 15 Mei 2027, pukul 08.00 WIB.
+const weddingDate = new Date("2027-05-15T08:00:00+07:00");
 
 // =====================================
 // PERSONALIZED GUEST NAME
