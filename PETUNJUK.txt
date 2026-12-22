@@ -1,0 +1,25 @@
+WEDDING INVITATION FAIZ & VERGILIA — LIBRARY CINEMATIC REDESIGN
+
+Versi ini menggunakan tanggal Sabtu, 15 Mei 2027 dan mempertahankan fungsi dari versi sebelumnya:
+- Opening undangan dan nama tamu melalui ?to=
+- Musik latar
+- Countdown
+- Detail akad dan resepsi serta Google Maps
+- Galeri foto
+- RSVP + pesan dalam satu formulir yang dikirim ke Google Sheets melalui Apps Script
+- Wedding Gift dan tombol copy nomor rekening setelah placeholder diganti
+
+CARA MEMASANG:
+1. Backup folder proyek C:\Wedding - Invitation terlebih dahulu.
+2. Ekstrak ZIP ini.
+3. Salin index.html, style.css, dan script.js ke folder proyek lama, lalu Replace.
+4. Jangan hapus folder music yang sudah berisi wedding-song.mp3.
+5. Jalankan dengan Live Server untuk memeriksa tampilan.
+6. Jika sudah sesuai, buka GitHub Desktop, Commit to main, lalu Push origin agar GitHub Pages diperbarui.
+
+CATATAN:
+- Foto galeri masih menggunakan foto contoh dari Unsplash; ganti dengan foto asli sebelum dibagikan luas.
+- Nama orang tua, kisah cinta, dan rekening masih placeholder.
+- Formulir RSVP masih menggunakan URL Google Apps Script yang sudah ada di script.js.
+- Animasi pembukaan dibuat lebih lambat; scroll reveal juga dibuat cinematic dan lembut.
+- Background perpustakaan pilihan pengguna sudah dipasang secara global melalui assets/library-tim-background.webp. Foto tampil di seluruh halaman dengan overlay hangat agar teks tetap terbaca.

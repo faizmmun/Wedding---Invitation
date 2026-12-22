@@ -674,3 +674,73 @@ footer { background: linear-gradient(145deg,rgba(36,47,34,.91),rgba(60,70,51,.88
 @media (max-width:650px) {
   body::after { background-position: 52% center; }
 }
+
+
+/* FIX: visible TIM library photograph across the invitation */
+html {
+    background: #e8e1d2;
+}
+body {
+    background-color: #e8e1d2;
+    background-image:
+        linear-gradient(rgba(243, 239, 229, .48), rgba(243, 239, 229, .48)),
+        url("assets/library-tim-background.webp");
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+/* Let the photograph show through while keeping text legible */
+#opening {
+    background:
+        linear-gradient(rgba(243, 239, 229, .48), rgba(243, 239, 229, .48));
+}
+.paper-section {
+    background: rgba(251, 249, 243, .78);
+    backdrop-filter: blur(2px);
+}
+.chapter-section {
+    background: rgba(243, 239, 229, .76);
+    backdrop-filter: blur(2px);
+}
+/* Keep selected dark feature sections intentionally dark */
+#countdown, footer {
+    background: rgba(66, 75, 56, .94);
+}
+
+
+/* VERSION 5.4 — CINEMATIC BACKGROUND & PAGE MOTION */
+body::after {
+  background-image:
+    linear-gradient(rgba(245,239,225,.34), rgba(245,239,225,.43)),
+    url("assets/library-tim-background.webp");
+  background-position: center center;
+  transform: scale(1.04);
+  transform-origin: center center;
+  animation: library-drift 42s ease-in-out infinite alternate;
+  will-change: transform, background-position;
+}
+@keyframes library-drift {
+  0% { transform: scale(1.04); background-position: 48% 48%; }
+  100% { transform: scale(1.13); background-position: 53% 52%; }
+}
+/* Gentle chapter entrance: long, restrained cinematic timing */
+main section:not(#opening) .section-inner {
+  transition: opacity 1.1s ease;
+}
+main section:not(#opening) .chapter-footer {
+  transition: opacity 1.4s ease, transform 1.6s cubic-bezier(.16,1,.3,1);
+}
+.chapter-footer { transform: translateY(12px); }
+.chapter-footer.reveal.is-visible { transform: translateY(0); }
+/* Preserve a calmer, static background for visitors who request reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  body::after { animation: none; transform: none; }
+}
+@media (max-width:650px) {
+  body::after { background-position: 52% center; }
+  @keyframes library-drift {
+    0% { transform: scale(1.04); background-position: 50% 48%; }
+    100% { transform: scale(1.10); background-position: 54% 52%; }
+  }
+}
